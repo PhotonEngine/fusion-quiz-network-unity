@@ -8,8 +8,8 @@ A quiz game for up to 8 players with voice chat and shared drawing, built with F
 
 Players talk through Photon Voice while they play and draw over the screen to point at answers. Every player synchronizes their own drawing in real time, and everyone sees the lines in the color of their avatar.
 
-![Question with drawings](https://doc.photonengine.com/docs/img/fusion/v2/game-samples/quiz-network/question.png)
-![Final results](https://doc.photonengine.com/docs/img/fusion/v2/game-samples/quiz-network/results.png)
+![Question with drawings and answer reveal](https://doc.photonengine.com/docs/img/fusion/v2/game-samples/quiz-network/question.gif)
+![Final results](https://doc.photonengine.com/docs/img/fusion/v2/game-samples/quiz-network/results.gif)
 
 ## Documentation
 
