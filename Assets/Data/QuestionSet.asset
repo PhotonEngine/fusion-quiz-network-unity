@@ -1,0 +1,2416 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 651b9eadd5634313ad035315c564cbd5, type: 3}
+  m_Name: QuestionSet
+  m_EditorClassIdentifier: 
+  QuestionsCsv: {fileID: 4900000, guid: f9a9e8b2ecaeccc42ac6463c7bbb2895, type: 3}
+  Questions:
+  - Text: What is the capital of France?
+    CorrectAnswer: Paris
+    WrongAnswers:
+    - Berlin
+    - Rome
+    - Madrid
+  - Text: In which year did World War II end?
+    CorrectAnswer: 1945
+    WrongAnswers:
+    - 1943
+    - 1947
+    - 1950
+  - Text: Who wrote the play "Romeo and Juliet"?
+    CorrectAnswer: William Shakespeare
+    WrongAnswers:
+    - Charles Dickens
+    - Jane Austen
+    - Mark Twain
+  - Text: What is the largest planet in our solar system?
+    CorrectAnswer: Jupiter
+    WrongAnswers:
+    - Venus
+    - Mars
+    - Saturn
+  - Text: What is the chemical symbol for gold?
+    CorrectAnswer: Au
+    WrongAnswers:
+    - Ag
+    - Fe
+    - Hg
+  - Text: Which famous scientist developed the theory of relativity?
+    CorrectAnswer: Albert Einstein
+    WrongAnswers:
+    - Isaac Newton
+    - Galileo Galilei
+    - Stephen Hawking
+  - Text: In what year did the Titanic sink?
+    CorrectAnswer: 1912
+    WrongAnswers:
+    - 1910
+    - 1915
+    - 1920
+  - Text: What is the capital of Japan?
+    CorrectAnswer: Tokyo
+    WrongAnswers:
+    - Seoul
+    - Beijing
+    - Bangkok
+  - Text: Who painted the Mona Lisa?
+    CorrectAnswer: Leonardo da Vinci
+    WrongAnswers:
+    - Vincent van Gogh
+    - Pablo Picasso
+    - Michelangelo
+  - Text: What is the largest ocean on Earth?
+    CorrectAnswer: Pacific Ocean
+    WrongAnswers:
+    - Atlantic Ocean
+    - Indian Ocean
+    - Arctic Ocean
+  - Text: Which planet is known as the "Red Planet"?
+    CorrectAnswer: Mars
+    WrongAnswers:
+    - Venus
+    - Jupiter
+    - Saturn
+  - Text: Who is the author of the Harry Potter series?
+    CorrectAnswer: J.K. Rowling
+    WrongAnswers:
+    - J.R.R. Tolkien
+    - George R.R. Martin
+    - Suzanne Collins
+  - Text: What is the capital of Australia?
+    CorrectAnswer: Canberra
+    WrongAnswers:
+    - Sydney
+    - Melbourne
+    - Brisbane
+  - Text: Who was the first US President to resign from office?
+    CorrectAnswer: Richard Nixon
+    WrongAnswers:
+    - Andrew Johnson
+    - Bill Clinton
+    - Gerald Ford
+  - Text: Which element has the chemical symbol "O"?
+    CorrectAnswer: Oxygen
+    WrongAnswers:
+    - Gold
+    - Iron
+    - Silver
+  - Text: What is the currency of China?
+    CorrectAnswer: Yuan
+    WrongAnswers:
+    - Yen
+    - Won
+    - Ringgit
+  - Text: Who wrote the play "Hamlet"?
+    CorrectAnswer: William Shakespeare
+    WrongAnswers:
+    - Jane Austen
+    - Charles Dickens
+    - F. Scott Fitzgerald
+  - Text: In which year did the Berlin Wall fall?
+    CorrectAnswer: 1989
+    WrongAnswers:
+    - 1985
+    - 1991
+    - 1995
+  - Text: What is the largest mammal in the world?
+    CorrectAnswer: Blue whale
+    WrongAnswers:
+    - Elephant
+    - Giraffe
+    - Gorilla
+  - Text: Who is known as the "Father of Computers"?
+    CorrectAnswer: Charles Babbage
+    WrongAnswers:
+    - Alan Turing
+    - Bill Gates
+    - Steve Jobs
+  - Text: What is the official language of Brazil?
+    CorrectAnswer: Portuguese
+    WrongAnswers:
+    - Spanish
+    - French
+    - Italian
+  - Text: Who painted the Starry Night?
+    CorrectAnswer: Vincent van Gogh
+    WrongAnswers:
+    - Claude Monet
+    - Pablo Picasso
+    - "Salvador Dal\xED"
+  - Text: In which country is the Great Barrier Reef located?
+    CorrectAnswer: Australia
+    WrongAnswers:
+    - Brazil
+    - Mexico
+    - India
+  - Text: What is the smallest prime number?
+    CorrectAnswer: 2
+    WrongAnswers:
+    - 0
+    - 1
+    - 3
+  - Text: Which planet is known as the "Blue Planet"?
+    CorrectAnswer: Earth
+    WrongAnswers:
+    - Venus
+    - Mars
+    - Jupiter
+  - Text: What is the chemical symbol for silver?
+    CorrectAnswer: Ag
+    WrongAnswers:
+    - Si
+    - Au
+    - Fe
+  - Text: Who wrote the play "Macbeth"?
+    CorrectAnswer: William Shakespeare
+    WrongAnswers:
+    - Jane Austen
+    - Charles Dickens
+    - F. Scott Fitzgerald
+  - Text: In which year did the United States declare its independence?
+    CorrectAnswer: 1776
+    WrongAnswers:
+    - 1774
+    - 1783
+    - 1800
+  - Text: What is the largest desert in the world?
+    CorrectAnswer: Antarctica
+    WrongAnswers:
+    - Sahara Desert
+    - Arabian Desert
+    - Gobi Desert
+  - Text: Who is the Greek god of the sea?
+    CorrectAnswer: Poseidon
+    WrongAnswers:
+    - Zeus
+    - Apollo
+    - Hermes
+  - Text: What is the capital of Canada?
+    CorrectAnswer: Ottawa
+    WrongAnswers:
+    - Toronto
+    - Vancouver
+    - Montreal
+  - Text: Who wrote the novel "To Kill a Mockingbird"?
+    CorrectAnswer: Harper Lee
+    WrongAnswers:
+    - J.R.R. Tolkien
+    - Jane Austen
+    - George Orwell
+  - Text: What is the square root of 64?
+    CorrectAnswer: 8
+    WrongAnswers:
+    - 6
+    - 10
+    - 12
+  - Text: Which planet is known as the "Morning Star" or "Evening Star"?
+    CorrectAnswer: Venus
+    WrongAnswers:
+    - Mars
+    - Jupiter
+    - Mercury
+  - Text: What is the chemical symbol for water?
+    CorrectAnswer: H2O
+    WrongAnswers:
+    - CO2
+    - O2
+    - N2
+  - Text: Who painted the Last Supper?
+    CorrectAnswer: Leonardo da Vinci
+    WrongAnswers:
+    - Michelangelo
+    - Vincent van Gogh
+    - Pablo Picasso
+  - Text: In which year did Christopher Columbus first reach the Americas?
+    CorrectAnswer: 1492
+    WrongAnswers:
+    - 1500
+    - 1607
+    - 1776
+  - Text: What is the largest bird in the world?
+    CorrectAnswer: Ostrich
+    WrongAnswers:
+    - Eagle
+    - Penguin
+    - Falcon
+  - Text: Who is the author of "The Great Gatsby"?
+    CorrectAnswer: F. Scott Fitzgerald
+    WrongAnswers:
+    - Ernest Hemingway
+    - Jane Austen
+    - George Orwell
+  - Text: What is the speed of light?
+    CorrectAnswer: 300,000 km/s
+    WrongAnswers:
+    - 150,000 km/s
+    - 500,000 km/s
+    - 10,000 km/s
+  - Text: Which country is known as the Land of the Rising Sun?
+    CorrectAnswer: Japan
+    WrongAnswers:
+    - China
+    - South Korea
+    - Vietnam
+  - Text: What is the currency of the United Kingdom?
+    CorrectAnswer: Pound Sterling
+    WrongAnswers:
+    - Euro
+    - Dollar
+    - Yen
+  - Text: Who is the lead vocalist of the band Queen?
+    CorrectAnswer: Freddie Mercury
+    WrongAnswers:
+    - John Lennon
+    - Mick Jagger
+    - David Bowie
+  - Text: In which year did the first moon landing occur?
+    CorrectAnswer: 1969
+    WrongAnswers:
+    - 1961
+    - 1975
+    - 1983
+  - Text: What is the largest island in the world?
+    CorrectAnswer: Greenland
+    WrongAnswers:
+    - Australia
+    - Borneo
+    - Madagascar
+  - Text: Who painted the Sistine Chapel ceiling?
+    CorrectAnswer: Michelangelo
+    WrongAnswers:
+    - Leonardo da Vinci
+    - Raphael
+    - Donatello
+  - Text: What is the administrative capital of South Africa?
+    CorrectAnswer: Pretoria
+    WrongAnswers:
+    - Johannesburg
+    - Durban
+    - Nairobi
+  - Text: Who discovered penicillin?
+    CorrectAnswer: Alexander Fleming
+    WrongAnswers:
+    - Marie Curie
+    - Louis Pasteur
+    - Joseph Lister
+  - Text: What is the largest moon of Jupiter?
+    CorrectAnswer: Ganymede
+    WrongAnswers:
+    - Io
+    - Europa
+    - Callisto
+  - Text: Who wrote the novel "1984"?
+    CorrectAnswer: George Orwell
+    WrongAnswers:
+    - Aldous Huxley
+    - Ray Bradbury
+    - H.G. Wells
+  - Text: What is the capital of Turkey?
+    CorrectAnswer: Ankara
+    WrongAnswers:
+    - Istanbul
+    - Izmir
+    - Antalya
+  - Text: What is the capital of Switzerland?
+    CorrectAnswer: Bern
+    WrongAnswers:
+    - Zurich
+    - Geneva
+    - Basel
+  - Text: What is the capital of New Zealand?
+    CorrectAnswer: Wellington
+    WrongAnswers:
+    - Auckland
+    - Christchurch
+    - Queenstown
+  - Text: What is the capital of Brazil?
+    CorrectAnswer: "Bras\xEDlia"
+    WrongAnswers:
+    - Rio de Janeiro
+    - "S\xE3o Paulo"
+    - Salvador
+  - Text: What is the capital of Morocco?
+    CorrectAnswer: Rabat
+    WrongAnswers:
+    - Casablanca
+    - Marrakesh
+    - Fez
+  - Text: What is the capital of the Netherlands?
+    CorrectAnswer: Amsterdam
+    WrongAnswers:
+    - The Hague
+    - Rotterdam
+    - Utrecht
+  - Text: Which country has the most time zones, including territories?
+    CorrectAnswer: France
+    WrongAnswers:
+    - Russia
+    - United States
+    - United Kingdom
+  - Text: What is the smallest country in the world?
+    CorrectAnswer: Vatican City
+    WrongAnswers:
+    - Monaco
+    - San Marino
+    - Liechtenstein
+  - Text: Which country has the largest population?
+    CorrectAnswer: India
+    WrongAnswers:
+    - China
+    - United States
+    - Indonesia
+  - Text: What is the tallest mountain in Africa?
+    CorrectAnswer: Kilimanjaro
+    WrongAnswers:
+    - Mount Kenya
+    - Mount Toubkal
+    - Mount Stanley
+  - Text: Which country has the most lakes?
+    CorrectAnswer: Canada
+    WrongAnswers:
+    - Finland
+    - Russia
+    - Sweden
+  - Text: What is the deepest lake in the world?
+    CorrectAnswer: Lake Baikal
+    WrongAnswers:
+    - Lake Tanganyika
+    - Caspian Sea
+    - Lake Superior
+  - Text: Which sea has no coastline?
+    CorrectAnswer: Sargasso Sea
+    WrongAnswers:
+    - Dead Sea
+    - Caspian Sea
+    - Aral Sea
+  - Text: Which continent lies in all four hemispheres?
+    CorrectAnswer: Africa
+    WrongAnswers:
+    - Asia
+    - South America
+    - Europe
+  - Text: Which country has the longest coastline?
+    CorrectAnswer: Canada
+    WrongAnswers:
+    - Russia
+    - Indonesia
+    - Australia
+  - Text: What is the driest non-polar desert in the world?
+    CorrectAnswer: Atacama
+    WrongAnswers:
+    - Sahara
+    - Gobi
+    - Kalahari
+  - Text: Which two countries share the longest border?
+    CorrectAnswer: Canada and USA
+    WrongAnswers:
+    - Russia and China
+    - Russia and Mongolia
+    - Chile and Argentina
+  - Text: Which city is located on two continents?
+    CorrectAnswer: Istanbul
+    WrongAnswers:
+    - Cairo
+    - Moscow
+    - Athens
+  - Text: Which country has the most islands?
+    CorrectAnswer: Sweden
+    WrongAnswers:
+    - Indonesia
+    - Philippines
+    - Norway
+  - Text: What is the highest waterfall in the world?
+    CorrectAnswer: Angel Falls
+    WrongAnswers:
+    - Niagara Falls
+    - Victoria Falls
+    - Iguazu Falls
+  - Text: Which US state is the largest by area?
+    CorrectAnswer: Alaska
+    WrongAnswers:
+    - Texas
+    - California
+    - Montana
+  - Text: Which country has the most pyramids?
+    CorrectAnswer: Sudan
+    WrongAnswers:
+    - Egypt
+    - Mexico
+    - Peru
+  - Text: The prime meridian passes through which city?
+    CorrectAnswer: London
+    WrongAnswers:
+    - Paris
+    - Lisbon
+    - Dublin
+  - Text: Mount Everest sits on the border of Nepal and which country?
+    CorrectAnswer: China
+    WrongAnswers:
+    - India
+    - Bhutan
+    - Pakistan
+  - Text: What is the largest country in Africa by area?
+    CorrectAnswer: Algeria
+    WrongAnswers:
+    - Sudan
+    - DR Congo
+    - Libya
+  - Text: Which is the northernmost capital of a sovereign country?
+    CorrectAnswer: Reykjavik
+    WrongAnswers:
+    - Oslo
+    - Helsinki
+    - Stockholm
+  - Text: Which is the only country with a non-rectangular flag?
+    CorrectAnswer: Nepal
+    WrongAnswers:
+    - Switzerland
+    - Qatar
+    - Bhutan
+  - Text: Which of these countries drives on the left?
+    CorrectAnswer: Japan
+    WrongAnswers:
+    - China
+    - South Korea
+    - Brazil
+  - Text: Who was the first Roman emperor?
+    CorrectAnswer: Augustus
+    WrongAnswers:
+    - Julius Caesar
+    - Nero
+    - Caligula
+  - Text: In which year did World War I begin?
+    CorrectAnswer: 1914
+    WrongAnswers:
+    - 1912
+    - 1916
+    - 1918
+  - Text: Who was the first woman to win a Nobel Prize?
+    CorrectAnswer: Marie Curie
+    WrongAnswers:
+    - Mother Teresa
+    - Rosalind Franklin
+    - Florence Nightingale
+  - Text: What was the largest contiguous land empire in history?
+    CorrectAnswer: Mongol Empire
+    WrongAnswers:
+    - Roman Empire
+    - British Empire
+    - Ottoman Empire
+  - Text: In which city was Archduke Franz Ferdinand assassinated?
+    CorrectAnswer: Sarajevo
+    WrongAnswers:
+    - Vienna
+    - Belgrade
+    - Budapest
+  - Text: Who was the first person in space?
+    CorrectAnswer: Yuri Gagarin
+    WrongAnswers:
+    - Neil Armstrong
+    - Alan Shepard
+    - John Glenn
+  - Text: Which wonder of the ancient world is still standing?
+    CorrectAnswer: Great Pyramid
+    WrongAnswers:
+    - Colossus of Rhodes
+    - Hanging Gardens
+    - Temple of Artemis
+  - Text: In which year did the French Revolution begin?
+    CorrectAnswer: 1789
+    WrongAnswers:
+    - 1776
+    - 1799
+    - 1815
+  - Text: In which year did the Soviet Union dissolve?
+    CorrectAnswer: 1991
+    WrongAnswers:
+    - 1989
+    - 1990
+    - 1993
+  - Text: Who appears on the US $100 bill?
+    CorrectAnswer: Benjamin Franklin
+    WrongAnswers:
+    - George Washington
+    - Abraham Lincoln
+    - Ulysses S. Grant
+  - Text: Which city was buried by the eruption of Mount Vesuvius in 79 AD?
+    CorrectAnswer: Pompeii
+    WrongAnswers:
+    - Troy
+    - Carthage
+    - Sparta
+  - Text: What was the name of the first artificial satellite?
+    CorrectAnswer: Sputnik 1
+    WrongAnswers:
+    - Explorer 1
+    - Apollo 1
+    - Vostok 1
+  - Text: Which war was fought between the houses of Lancaster and York?
+    CorrectAnswer: Wars of the Roses
+    WrongAnswers:
+    - Hundred Years' War
+    - English Civil War
+    - Thirty Years' War
+  - Text: Who was the first person to reach the South Pole?
+    CorrectAnswer: Roald Amundsen
+    WrongAnswers:
+    - Robert Falcon Scott
+    - Ernest Shackleton
+    - Edmund Hillary
+  - Text: Which civilization built Machu Picchu?
+    CorrectAnswer: Inca
+    WrongAnswers:
+    - Aztec
+    - Maya
+    - Olmec
+  - Text: In which year did the Chernobyl disaster happen?
+    CorrectAnswer: 1986
+    WrongAnswers:
+    - 1979
+    - 1984
+    - 1989
+  - Text: Which country gave the Statue of Liberty to the United States?
+    CorrectAnswer: France
+    WrongAnswers:
+    - United Kingdom
+    - Spain
+    - Netherlands
+  - Text: How long did the Hundred Years' War last?
+    CorrectAnswer: 116 years
+    WrongAnswers:
+    - 100 years
+    - 99 years
+    - 87 years
+  - Text: Which city was the capital of the Byzantine Empire?
+    CorrectAnswer: Constantinople
+    WrongAnswers:
+    - Athens
+    - Rome
+    - Alexandria
+  - Text: In which year was Napoleon defeated at Waterloo?
+    CorrectAnswer: 1815
+    WrongAnswers:
+    - 1805
+    - 1812
+    - 1821
+  - Text: Which document did King John of England agree to in 1215?
+    CorrectAnswer: Magna Carta
+    WrongAnswers:
+    - Bill of Rights
+    - Domesday Book
+    - Act of Union
+  - Text: Which country was the first to give women the right to vote?
+    CorrectAnswer: New Zealand
+    WrongAnswers:
+    - Finland
+    - United States
+    - United Kingdom
+  - Text: Who led the first expedition to sail around the world?
+    CorrectAnswer: Ferdinand Magellan
+    WrongAnswers:
+    - Christopher Columbus
+    - Vasco da Gama
+    - Francis Drake
+  - Text: The ancient city of Troy was located in which modern country?
+    CorrectAnswer: Turkey
+    WrongAnswers:
+    - Greece
+    - Italy
+    - Egypt
+  - Text: In which year did euro coins and banknotes enter circulation?
+    CorrectAnswer: 2002
+    WrongAnswers:
+    - 1999
+    - 2000
+    - 2004
+  - Text: What is the most abundant gas in Earth's atmosphere?
+    CorrectAnswer: Nitrogen
+    WrongAnswers:
+    - Oxygen
+    - Carbon dioxide
+    - Hydrogen
+  - Text: How many bones are in the adult human body?
+    CorrectAnswer: 206
+    WrongAnswers:
+    - 186
+    - 212
+    - 256
+  - Text: Which metal is liquid at room temperature?
+    CorrectAnswer: Mercury
+    WrongAnswers:
+    - Lead
+    - Tin
+    - Zinc
+  - Text: What is known as the powerhouse of the cell?
+    CorrectAnswer: Mitochondria
+    WrongAnswers:
+    - Nucleus
+    - Ribosome
+    - Golgi apparatus
+  - Text: What is the chemical symbol for potassium?
+    CorrectAnswer: K
+    WrongAnswers:
+    - P
+    - Po
+    - Pt
+  - Text: Which planet has the most moons?
+    CorrectAnswer: Saturn
+    WrongAnswers:
+    - Jupiter
+    - Uranus
+    - Neptune
+  - Text: What is the hottest planet in our solar system?
+    CorrectAnswer: Venus
+    WrongAnswers:
+    - Mercury
+    - Mars
+    - Jupiter
+  - Text: How long does sunlight take to reach Earth?
+    CorrectAnswer: About 8 minutes
+    WrongAnswers:
+    - About 8 seconds
+    - About 8 hours
+    - About 1 day
+  - Text: What is the largest organ of the human body?
+    CorrectAnswer: Skin
+    WrongAnswers:
+    - Liver
+    - Lungs
+    - Intestines
+  - Text: How many hearts does an octopus have?
+    CorrectAnswer: 3
+    WrongAnswers:
+    - 1
+    - 2
+    - 8
+  - Text: Which mammal is capable of true flight?
+    CorrectAnswer: Bat
+    WrongAnswers:
+    - Flying squirrel
+    - Sugar glider
+    - Colugo
+  - Text: What is the fastest animal in the world?
+    CorrectAnswer: Peregrine falcon
+    WrongAnswers:
+    - Cheetah
+    - Sailfish
+    - Golden eagle
+  - Text: What is the most common blood type?
+    CorrectAnswer: O positive
+    WrongAnswers:
+    - A positive
+    - B positive
+    - AB positive
+  - Text: What is the most abundant element in the universe?
+    CorrectAnswer: Hydrogen
+    WrongAnswers:
+    - Helium
+    - Oxygen
+    - Carbon
+  - Text: How many chromosomes do humans have?
+    CorrectAnswer: 46
+    WrongAnswers:
+    - 23
+    - 44
+    - 48
+  - Text: What is the closest star to Earth?
+    CorrectAnswer: The Sun
+    WrongAnswers:
+    - Proxima Centauri
+    - Sirius
+    - Polaris
+  - Text: What is a group of crows called?
+    CorrectAnswer: A murder
+    WrongAnswers:
+    - A parliament
+    - A pride
+    - A gaggle
+  - Text: Which is the longest-living vertebrate?
+    CorrectAnswer: Greenland shark
+    WrongAnswers:
+    - Giant tortoise
+    - Bowhead whale
+    - African elephant
+  - Text: What is the unit of electrical resistance?
+    CorrectAnswer: Ohm
+    WrongAnswers:
+    - Volt
+    - Ampere
+    - Watt
+  - Text: Which vitamin does the body produce when exposed to sunlight?
+    CorrectAnswer: Vitamin D
+    WrongAnswers:
+    - Vitamin A
+    - Vitamin C
+    - Vitamin B12
+  - Text: How many teeth does an adult human normally have?
+    CorrectAnswer: 32
+    WrongAnswers:
+    - 28
+    - 30
+    - 36
+  - Text: Which bird can fly backwards?
+    CorrectAnswer: Hummingbird
+    WrongAnswers:
+    - Kingfisher
+    - Swift
+    - Sparrow
+  - Text: What color is a polar bear's skin?
+    CorrectAnswer: Black
+    WrongAnswers:
+    - White
+    - Pink
+    - Grey
+  - Text: At what temperature are Celsius and Fahrenheit equal?
+    CorrectAnswer: -40
+    WrongAnswers:
+    - 0
+    - -32
+    - -100
+  - Text: What is absolute zero in Celsius?
+    CorrectAnswer: "-273 \xB0C"
+    WrongAnswers:
+    - "-100 \xB0C"
+    - "-459 \xB0C"
+    - "-1000 \xB0C"
+  - Text: Which planet rotates on its side?
+    CorrectAnswer: Uranus
+    WrongAnswers:
+    - Neptune
+    - Saturn
+    - Venus
+  - Text: How many planets in our solar system have rings?
+    CorrectAnswer: 4
+    WrongAnswers:
+    - 1
+    - 2
+    - 3
+  - Text: Which planet has the shortest day?
+    CorrectAnswer: Jupiter
+    WrongAnswers:
+    - Mercury
+    - Mars
+    - Saturn
+  - Text: Which organ produces insulin?
+    CorrectAnswer: Pancreas
+    WrongAnswers:
+    - Liver
+    - Kidney
+    - Spleen
+  - Text: What do bees collect to make honey?
+    CorrectAnswer: Nectar
+    WrongAnswers:
+    - Pollen
+    - Sap
+    - Dew
+  - Text: Which of these is botanically a berry?
+    CorrectAnswer: Banana
+    WrongAnswers:
+    - Strawberry
+    - Raspberry
+    - Blackberry
+  - Text: Which metal is the best conductor of electricity?
+    CorrectAnswer: Silver
+    WrongAnswers:
+    - Copper
+    - Gold
+    - Aluminium
+  - Text: Who wrote "Jane Eyre"?
+    CorrectAnswer: "Charlotte Bront\xEB"
+    WrongAnswers:
+    - "Emily Bront\xEB"
+    - Jane Austen
+    - Virginia Woolf
+  - Text: Who wrote "Frankenstein"?
+    CorrectAnswer: Mary Shelley
+    WrongAnswers:
+    - Bram Stoker
+    - Edgar Allan Poe
+    - H.G. Wells
+  - Text: Who wrote "Dracula"?
+    CorrectAnswer: Bram Stoker
+    WrongAnswers:
+    - Mary Shelley
+    - Oscar Wilde
+    - Arthur Conan Doyle
+  - Text: Who wrote "The Odyssey"?
+    CorrectAnswer: Homer
+    WrongAnswers:
+    - Virgil
+    - Sophocles
+    - Plato
+  - Text: Who wrote "Don Quixote"?
+    CorrectAnswer: Miguel de Cervantes
+    WrongAnswers:
+    - Dante Alighieri
+    - Pablo Neruda
+    - Lope de Vega
+  - Text: Who wrote "War and Peace"?
+    CorrectAnswer: Leo Tolstoy
+    WrongAnswers:
+    - Fyodor Dostoevsky
+    - Anton Chekhov
+    - Vladimir Nabokov
+  - Text: Who painted "The Persistence of Memory" with its melting clocks?
+    CorrectAnswer: "Salvador Dal\xED"
+    WrongAnswers:
+    - Pablo Picasso
+    - "Ren\xE9 Magritte"
+    - "Joan Mir\xF3"
+  - Text: Who painted "Guernica"?
+    CorrectAnswer: Pablo Picasso
+    WrongAnswers:
+    - "Salvador Dal\xED"
+    - Francisco Goya
+    - "Joan Mir\xF3"
+  - Text: Who painted "The Scream"?
+    CorrectAnswer: Edvard Munch
+    WrongAnswers:
+    - Vincent van Gogh
+    - Gustav Klimt
+    - Henri Matisse
+  - Text: Who sculpted "The Thinker"?
+    CorrectAnswer: Auguste Rodin
+    WrongAnswers:
+    - Michelangelo
+    - Donatello
+    - Bernini
+  - Text: Who painted "Girl with a Pearl Earring"?
+    CorrectAnswer: Johannes Vermeer
+    WrongAnswers:
+    - Rembrandt
+    - Peter Paul Rubens
+    - Jan van Eyck
+  - Text: In which museum does the Mona Lisa hang?
+    CorrectAnswer: Louvre
+    WrongAnswers:
+    - Uffizi
+    - Prado
+    - "Mus\xE9e d'Orsay"
+  - Text: Which composer kept writing music after going deaf?
+    CorrectAnswer: Beethoven
+    WrongAnswers:
+    - Mozart
+    - Bach
+    - Haydn
+  - Text: How many strings does a violin have?
+    CorrectAnswer: 4
+    WrongAnswers:
+    - 5
+    - 6
+    - 8
+  - Text: How many keys does a standard piano have?
+    CorrectAnswer: 88
+    WrongAnswers:
+    - 76
+    - 84
+    - 96
+  - Text: Which band released "The Dark Side of the Moon"?
+    CorrectAnswer: Pink Floyd
+    WrongAnswers:
+    - Led Zeppelin
+    - The Rolling Stones
+    - The Who
+  - Text: Kurt Cobain was the frontman of which band?
+    CorrectAnswer: Nirvana
+    WrongAnswers:
+    - Pearl Jam
+    - Soundgarden
+    - Foo Fighters
+  - Text: What is the best-selling album of all time?
+    CorrectAnswer: Thriller
+    WrongAnswers:
+    - Back in Black
+    - Abbey Road
+    - Rumours
+  - Text: Which film won the first Oscar for Best Animated Feature?
+    CorrectAnswer: Shrek
+    WrongAnswers:
+    - Toy Story
+    - Monsters Inc.
+    - Finding Nemo
+  - Text: In "The Matrix", which color pill does Neo take?
+    CorrectAnswer: Red
+    WrongAnswers:
+    - Blue
+    - Green
+    - White
+  - Text: Who played the Joker in "The Dark Knight"?
+    CorrectAnswer: Heath Ledger
+    WrongAnswers:
+    - Joaquin Phoenix
+    - Jack Nicholson
+    - Jared Leto
+  - Text: Which film features the line "Here's looking at you, kid"?
+    CorrectAnswer: Casablanca
+    WrongAnswers:
+    - Gone with the Wind
+    - Citizen Kane
+    - The Maltese Falcon
+  - Text: What was Disney's first feature-length animated film?
+    CorrectAnswer: Snow White
+    WrongAnswers:
+    - Pinocchio
+    - Bambi
+    - Cinderella
+  - Text: In Greek mythology, who flew too close to the sun?
+    CorrectAnswer: Icarus
+    WrongAnswers:
+    - Daedalus
+    - Perseus
+    - Prometheus
+  - Text: Which day of the week is named after the Norse god Thor?
+    CorrectAnswer: Thursday
+    WrongAnswers:
+    - Tuesday
+    - Wednesday
+    - Friday
+  - Text: What is the name of the coffee shop in "Friends"?
+    CorrectAnswer: Central Perk
+    WrongAnswers:
+    - "Caf\xE9 Nervosa"
+    - "Monk's Caf\xE9"
+    - The Coffee Bean
+  - Text: In which fictional town do the Simpsons live?
+    CorrectAnswer: Springfield
+    WrongAnswers:
+    - Shelbyville
+    - Quahog
+    - South Park
+  - Text: What is the best-selling video game of all time?
+    CorrectAnswer: Minecraft
+    WrongAnswers:
+    - Tetris
+    - Grand Theft Auto V
+    - Wii Sports
+  - Text: What was Mario's profession in the original "Donkey Kong"?
+    CorrectAnswer: Carpenter
+    WrongAnswers:
+    - Plumber
+    - Electrician
+    - Painter
+  - Text: Who invented the World Wide Web?
+    CorrectAnswer: Tim Berners-Lee
+    WrongAnswers:
+    - Bill Gates
+    - Vint Cerf
+    - Steve Jobs
+  - Text: How many bits are in a byte?
+    CorrectAnswer: 8
+    WrongAnswers:
+    - 4
+    - 16
+    - 32
+  - Text: Who co-founded Microsoft with Bill Gates?
+    CorrectAnswer: Paul Allen
+    WrongAnswers:
+    - Steve Ballmer
+    - Steve Wozniak
+    - Larry Ellison
+  - Text: In which year was the first iPhone released?
+    CorrectAnswer: 2007
+    WrongAnswers:
+    - 2005
+    - 2008
+    - 2010
+  - Text: Which programming language is named after a comedy group?
+    CorrectAnswer: Python
+    WrongAnswers:
+    - Ruby
+    - Java
+    - Perl
+  - Text: Which company's search engine was originally called "BackRub"?
+    CorrectAnswer: Google
+    WrongAnswers:
+    - Yahoo
+    - Microsoft
+    - AltaVista
+  - Text: Which animal is the mascot of Linux?
+    CorrectAnswer: Penguin
+    WrongAnswers:
+    - Fox
+    - Gnu
+    - Elephant
+  - Text: In which city were the first modern Olympic Games held?
+    CorrectAnswer: Athens
+    WrongAnswers:
+    - Paris
+    - London
+    - Rome
+  - Text: Which country has won the most FIFA World Cups?
+    CorrectAnswer: Brazil
+    WrongAnswers:
+    - Germany
+    - Italy
+    - Argentina
+  - Text: How long is a marathon?
+    CorrectAnswer: 42.195 km
+    WrongAnswers:
+    - 40 km
+    - 45.5 km
+    - 38.6 km
+  - Text: In tennis, what is a score of zero called?
+    CorrectAnswer: Love
+    WrongAnswers:
+    - Nil
+    - Duck
+    - Blank
+  - Text: On which surface is Wimbledon played?
+    CorrectAnswer: Grass
+    WrongAnswers:
+    - Clay
+    - Hard court
+    - Carpet
+  - Text: What is the highest score possible with a single dart?
+    CorrectAnswer: 60
+    WrongAnswers:
+    - 50
+    - 20
+    - 100
+  - Text: Which chess piece can jump over other pieces?
+    CorrectAnswer: Knight
+    WrongAnswers:
+    - Bishop
+    - Rook
+    - Queen
+  - Text: What is the national sport of Japan?
+    CorrectAnswer: Sumo
+    WrongAnswers:
+    - Judo
+    - Karate
+    - Baseball
+  - Text: What color jersey does the leader of the Tour de France wear?
+    CorrectAnswer: Yellow
+    WrongAnswers:
+    - Green
+    - Red
+    - White
+  - Text: Which language has the most native speakers?
+    CorrectAnswer: Mandarin Chinese
+    WrongAnswers:
+    - English
+    - Spanish
+    - Hindi
+  - Text: Which letter is the most common in English?
+    CorrectAnswer: E
+    WrongAnswers:
+    - A
+    - T
+    - S
+  - Text: Which letter does not appear in the name of any US state?
+    CorrectAnswer: Q
+    WrongAnswers:
+    - J
+    - X
+    - Z
+  - Text: What is the main ingredient of hummus?
+    CorrectAnswer: Chickpeas
+    WrongAnswers:
+    - Lentils
+    - Sesame seeds
+    - White beans
+  - Text: The croissant is based on a pastry from which country?
+    CorrectAnswer: Austria
+    WrongAnswers:
+    - France
+    - Belgium
+    - Italy
+  - Text: In which country was the Caesar salad invented?
+    CorrectAnswer: Mexico
+    WrongAnswers:
+    - Italy
+    - United States
+    - Greece
+  - Text: What is the most expensive spice by weight?
+    CorrectAnswer: Saffron
+    WrongAnswers:
+    - Vanilla
+    - Cardamom
+    - Cinnamon
+  - Text: Which country produces the most coffee?
+    CorrectAnswer: Brazil
+    WrongAnswers:
+    - Colombia
+    - Vietnam
+    - Ethiopia
+  - Text: What is the most consumed drink in the world after water?
+    CorrectAnswer: Tea
+    WrongAnswers:
+    - Coffee
+    - Beer
+    - Milk
+  - Text: What do opposite sides of a die always add up to?
+    CorrectAnswer: 7
+    WrongAnswers:
+    - 6
+    - 8
+    - 12
+  - Text: How many dots are there on a pair of dice?
+    CorrectAnswer: 42
+    WrongAnswers:
+    - 36
+    - 40
+    - 48
+  - Text: What is the Roman numeral for 50?
+    CorrectAnswer: L
+    WrongAnswers:
+    - V
+    - C
+    - D
+  - Text: 'What comes next: 1, 1, 2, 3, 5, 8, ...?'
+    CorrectAnswer: 13
+    WrongAnswers:
+    - 11
+    - 12
+    - 16
+  - Text: How many minutes are in a day?
+    CorrectAnswer: 1440
+    WrongAnswers:
+    - 1240
+    - 1640
+    - 3600
+  - Text: What is the fear of heights called?
+    CorrectAnswer: Acrophobia
+    WrongAnswers:
+    - Agoraphobia
+    - Vertigo
+    - Claustrophobia
+  - Text: Which of these countries does not use the euro?
+    CorrectAnswer: Sweden
+    WrongAnswers:
+    - Finland
+    - Ireland
+    - Portugal
+  - Text: How many stripes are on the flag of the United States?
+    CorrectAnswer: 13
+    WrongAnswers:
+    - 11
+    - 12
+    - 50
+  - Text: How many member states does the United Nations have?
+    CorrectAnswer: 193
+    WrongAnswers:
+    - 175
+    - 206
+    - 251
+  - Text: How many countries are in the European Union?
+    CorrectAnswer: 27
+    WrongAnswers:
+    - 25
+    - 28
+    - 30
+  - Text: In which country was LEGO invented?
+    CorrectAnswer: Denmark
+    WrongAnswers:
+    - Sweden
+    - Germany
+    - Netherlands
+  - Text: What is the capital of Nigeria?
+    CorrectAnswer: Abuja
+    WrongAnswers:
+    - Lagos
+    - Kano
+    - Ibadan
+  - Text: What is the capital of Pakistan?
+    CorrectAnswer: Islamabad
+    WrongAnswers:
+    - Karachi
+    - Lahore
+    - Peshawar
+  - Text: What is the capital of Vietnam?
+    CorrectAnswer: Hanoi
+    WrongAnswers:
+    - Ho Chi Minh City
+    - Da Nang
+    - Hue
+  - Text: What is the capital of Kazakhstan?
+    CorrectAnswer: Astana
+    WrongAnswers:
+    - Almaty
+    - Tashkent
+    - Bishkek
+  - Text: What is the capital of Colombia?
+    CorrectAnswer: "Bogot\xE1"
+    WrongAnswers:
+    - "Medell\xEDn"
+    - Cali
+    - Cartagena
+  - Text: What is the capital of New York State?
+    CorrectAnswer: Albany
+    WrongAnswers:
+    - New York City
+    - Buffalo
+    - Rochester
+  - Text: What is the capital of California?
+    CorrectAnswer: Sacramento
+    WrongAnswers:
+    - Los Angeles
+    - San Francisco
+    - San Diego
+  - Text: Which river flows through Baghdad?
+    CorrectAnswer: Tigris
+    WrongAnswers:
+    - Euphrates
+    - Jordan
+    - Nile
+  - Text: What is the longest river in Europe?
+    CorrectAnswer: Volga
+    WrongAnswers:
+    - Danube
+    - Rhine
+    - Dnieper
+  - Text: Which river flows through the most countries?
+    CorrectAnswer: Danube
+    WrongAnswers:
+    - Nile
+    - Rhine
+    - Amazon
+  - Text: In which country do Komodo dragons live in the wild?
+    CorrectAnswer: Indonesia
+    WrongAnswers:
+    - Philippines
+    - Malaysia
+    - Australia
+  - Text: In which country is Timbuktu?
+    CorrectAnswer: Mali
+    WrongAnswers:
+    - Niger
+    - Morocco
+    - Chad
+  - Text: Which desert covers southern Mongolia?
+    CorrectAnswer: Gobi
+    WrongAnswers:
+    - Kalahari
+    - Taklamakan
+    - Karakum
+  - Text: Which mountain range is the traditional border of Europe and Asia?
+    CorrectAnswer: Ural Mountains
+    WrongAnswers:
+    - Caucasus
+    - Carpathians
+    - Altai
+  - Text: Which country receives the most international tourists?
+    CorrectAnswer: France
+    WrongAnswers:
+    - Spain
+    - United States
+    - Italy
+  - Text: Which African country was never colonized by Europeans?
+    CorrectAnswer: Ethiopia
+    WrongAnswers:
+    - Kenya
+    - Ghana
+    - Nigeria
+  - Text: In which country is Angkor Wat?
+    CorrectAnswer: Cambodia
+    WrongAnswers:
+    - Thailand
+    - Vietnam
+    - Laos
+  - Text: In which country is the ancient city of Petra?
+    CorrectAnswer: Jordan
+    WrongAnswers:
+    - Egypt
+    - Israel
+    - Lebanon
+  - Text: In which city is the Taj Mahal?
+    CorrectAnswer: Agra
+    WrongAnswers:
+    - New Delhi
+    - Jaipur
+    - Mumbai
+  - Text: Which is the only US state that borders just one other state?
+    CorrectAnswer: Maine
+    WrongAnswers:
+    - Florida
+    - Alaska
+    - Washington
+  - Text: Which country has the most native Spanish speakers?
+    CorrectAnswer: Mexico
+    WrongAnswers:
+    - Spain
+    - Colombia
+    - Argentina
+  - Text: The Suez Canal connects the Mediterranean with which sea?
+    CorrectAnswer: Red Sea
+    WrongAnswers:
+    - Black Sea
+    - Arabian Sea
+    - Caspian Sea
+  - Text: What is the largest country located entirely in Europe?
+    CorrectAnswer: Ukraine
+    WrongAnswers:
+    - France
+    - Spain
+    - Sweden
+  - Text: Which country is completely surrounded by South Africa?
+    CorrectAnswer: Lesotho
+    WrongAnswers:
+    - Eswatini
+    - Botswana
+    - Namibia
+  - Text: What is the longest mountain range on land?
+    CorrectAnswer: Andes
+    WrongAnswers:
+    - Himalayas
+    - Rocky Mountains
+    - Ural Mountains
+  - Text: In which ocean is the Mariana Trench?
+    CorrectAnswer: Pacific Ocean
+    WrongAnswers:
+    - Atlantic Ocean
+    - Indian Ocean
+    - Arctic Ocean
+  - Text: Which country's flag features a cedar tree?
+    CorrectAnswer: Lebanon
+    WrongAnswers:
+    - Canada
+    - Cyprus
+    - Israel
+  - Text: Which animal appears on the flag of Wales?
+    CorrectAnswer: Dragon
+    WrongAnswers:
+    - Lion
+    - Unicorn
+    - Eagle
+  - Text: How many stars are on the flag of the European Union?
+    CorrectAnswer: 12
+    WrongAnswers:
+    - 15
+    - 27
+    - 10
+  - Text: What is in the centre of the flag of India?
+    CorrectAnswer: A wheel
+    WrongAnswers:
+    - A star
+    - A lotus
+    - A sun
+  - Text: How many time zones does China officially use?
+    CorrectAnswer: 1
+    WrongAnswers:
+    - 3
+    - 4
+    - 5
+  - Text: How many official languages does Switzerland have?
+    CorrectAnswer: 4
+    WrongAnswers:
+    - 2
+    - 3
+    - 5
+  - Text: What is the national animal of Scotland?
+    CorrectAnswer: Unicorn
+    WrongAnswers:
+    - Lion
+    - Stag
+    - Golden eagle
+  - Text: In which year did the Berlin Wall go up?
+    CorrectAnswer: 1961
+    WrongAnswers:
+    - 1949
+    - 1953
+    - 1968
+  - Text: Who was the last active pharaoh of ancient Egypt?
+    CorrectAnswer: Cleopatra
+    WrongAnswers:
+    - Tutankhamun
+    - Ramesses II
+    - Nefertiti
+  - Text: Whose tomb did Howard Carter discover in 1922?
+    CorrectAnswer: Tutankhamun
+    WrongAnswers:
+    - Ramesses II
+    - Cleopatra
+    - Khufu
+  - Text: Which empire did Suleiman the Magnificent rule?
+    CorrectAnswer: Ottoman Empire
+    WrongAnswers:
+    - Persian Empire
+    - Mughal Empire
+    - Byzantine Empire
+  - Text: Who was the first Emperor of China?
+    CorrectAnswer: Qin Shi Huang
+    WrongAnswers:
+    - Puyi
+    - Kublai Khan
+    - Genghis Khan
+  - Text: From which country did the United States buy Alaska?
+    CorrectAnswer: Russia
+    WrongAnswers:
+    - Canada
+    - United Kingdom
+    - Spain
+  - Text: Which country first landed a spacecraft on the Moon's far side?
+    CorrectAnswer: China
+    WrongAnswers:
+    - United States
+    - Soviet Union
+    - India
+  - Text: Who was the second person to walk on the Moon?
+    CorrectAnswer: Buzz Aldrin
+    WrongAnswers:
+    - Michael Collins
+    - John Glenn
+    - Yuri Gagarin
+  - Text: Which Apollo mission first landed people on the Moon?
+    CorrectAnswer: Apollo 11
+    WrongAnswers:
+    - Apollo 8
+    - Apollo 13
+    - Apollo 1
+  - Text: Who led the Bolsheviks in the 1917 Russian Revolution?
+    CorrectAnswer: Vladimir Lenin
+    WrongAnswers:
+    - Joseph Stalin
+    - Leon Trotsky
+    - Nicholas II
+  - Text: Who co-wrote "The Communist Manifesto" with Friedrich Engels?
+    CorrectAnswer: Karl Marx
+    WrongAnswers:
+    - Vladimir Lenin
+    - Leon Trotsky
+    - Adam Smith
+  - Text: In which year did World War II begin?
+    CorrectAnswer: 1939
+    WrongAnswers:
+    - 1937
+    - 1938
+    - 1941
+  - Text: Where did the Allies land on D-Day?
+    CorrectAnswer: Normandy
+    WrongAnswers:
+    - Calais
+    - Dunkirk
+    - Brittany
+  - Text: Who was known as the "Iron Lady"?
+    CorrectAnswer: Margaret Thatcher
+    WrongAnswers:
+    - Angela Merkel
+    - Golda Meir
+    - Indira Gandhi
+  - Text: "Who was known as the \"Maid of Orl\xE9ans\"?"
+    CorrectAnswer: Joan of Arc
+    WrongAnswers:
+    - Marie Antoinette
+    - Catherine de' Medici
+    - Anne Boleyn
+  - Text: Who is the longest-reigning British monarch?
+    CorrectAnswer: Elizabeth II
+    WrongAnswers:
+    - Victoria
+    - George III
+    - Henry VIII
+  - Text: Which Wonder of the Ancient World stood in Alexandria?
+    CorrectAnswer: The Lighthouse
+    WrongAnswers:
+    - The Colossus
+    - The Hanging Gardens
+    - The Mausoleum
+  - Text: Hannibal famously crossed the Alps with which animals?
+    CorrectAnswer: Elephants
+    WrongAnswers:
+    - Camels
+    - Lions
+    - Bears
+  - Text: Which city did the Aztecs build on a lake?
+    CorrectAnswer: Tenochtitlan
+    WrongAnswers:
+    - Cusco
+    - Teotihuacan
+    - Chichen Itza
+  - Text: In which year did the Western Roman Empire fall?
+    CorrectAnswer: 476
+    WrongAnswers:
+    - 410
+    - 395
+    - 1453
+  - Text: In which year did Constantinople fall to the Ottomans?
+    CorrectAnswer: 1453
+    WrongAnswers:
+    - 1204
+    - 1389
+    - 1492
+  - Text: Who first sailed from Europe to India around Africa?
+    CorrectAnswer: Vasco da Gama
+    WrongAnswers:
+    - Ferdinand Magellan
+    - Christopher Columbus
+    - Bartolomeu Dias
+  - Text: Which explorer gave his name to America?
+    CorrectAnswer: Amerigo Vespucci
+    WrongAnswers:
+    - Christopher Columbus
+    - John Cabot
+    - "Hern\xE1n Cort\xE9s"
+  - Text: Who conquered the Aztec Empire?
+    CorrectAnswer: "Hern\xE1n Cort\xE9s"
+    WrongAnswers:
+    - Francisco Pizarro
+    - Christopher Columbus
+    - "Ponce de Le\xF3n"
+  - Text: How many years did Nelson Mandela spend in prison?
+    CorrectAnswer: 27
+    WrongAnswers:
+    - 12
+    - 18
+    - 35
+  - Text: In which city was John F. Kennedy assassinated?
+    CorrectAnswer: Dallas
+    WrongAnswers:
+    - Houston
+    - Washington D.C.
+    - Chicago
+  - Text: In which year did the Wall Street Crash happen?
+    CorrectAnswer: 1929
+    WrongAnswers:
+    - 1919
+    - 1933
+    - 1939
+  - Text: What was the name of the plane that bombed Hiroshima?
+    CorrectAnswer: Enola Gay
+    WrongAnswers:
+    - Bockscar
+    - Memphis Belle
+    - Spirit of St. Louis
+  - Text: Which dynasty ruled Russia until 1917?
+    CorrectAnswer: Romanov
+    WrongAnswers:
+    - Habsburg
+    - Hohenzollern
+    - Rurik
+  - Text: Which country first legalized same-sex marriage?
+    CorrectAnswer: Netherlands
+    WrongAnswers:
+    - Denmark
+    - Canada
+    - Belgium
+  - Text: Who was the first woman in space?
+    CorrectAnswer: Valentina Tereshkova
+    WrongAnswers:
+    - Sally Ride
+    - Svetlana Savitskaya
+    - Mae Jemison
+  - Text: What was the name of the first dog to orbit Earth?
+    CorrectAnswer: Laika
+    WrongAnswers:
+    - Belka
+    - Strelka
+    - Sputnik
+  - Text: Which philosopher tutored Alexander the Great?
+    CorrectAnswer: Aristotle
+    WrongAnswers:
+    - Plato
+    - Socrates
+    - Pythagoras
+  - Text: In which year did India gain independence?
+    CorrectAnswer: 1947
+    WrongAnswers:
+    - 1945
+    - 1950
+    - 1957
+  - Text: The Rosetta Stone was key to deciphering which writing?
+    CorrectAnswer: Egyptian hieroglyphs
+    WrongAnswers:
+    - Cuneiform
+    - Linear B
+    - Mayan script
+  - Text: Which Viking reached North America around the year 1000?
+    CorrectAnswer: Leif Erikson
+    WrongAnswers:
+    - Erik the Red
+    - Ragnar Lothbrok
+    - Harald Hardrada
+  - Text: What is the chemical symbol for lead?
+    CorrectAnswer: Pb
+    WrongAnswers:
+    - Le
+    - Ld
+    - Pl
+  - Text: What is the chemical symbol for tungsten?
+    CorrectAnswer: W
+    WrongAnswers:
+    - Tu
+    - Tn
+    - Tg
+  - Text: What is the boiling point of water in Fahrenheit?
+    CorrectAnswer: "212 \xB0F"
+    WrongAnswers:
+    - "100 \xB0F"
+    - "180 \xB0F"
+    - "200 \xB0F"
+  - Text: How many elements are in the periodic table?
+    CorrectAnswer: 118
+    WrongAnswers:
+    - 108
+    - 112
+    - 128
+  - Text: What is the rarest blood type?
+    CorrectAnswer: AB negative
+    WrongAnswers:
+    - O negative
+    - B negative
+    - A negative
+  - Text: Which part of the eye gives it its colour?
+    CorrectAnswer: Iris
+    WrongAnswers:
+    - Pupil
+    - Retina
+    - Cornea
+  - Text: Which planet has a day longer than its year?
+    CorrectAnswer: Venus
+    WrongAnswers:
+    - Mercury
+    - Mars
+    - Neptune
+  - Text: How many moons does Mars have?
+    CorrectAnswer: 2
+    WrongAnswers:
+    - 0
+    - 1
+    - 4
+  - Text: What was Pluto reclassified as in 2006?
+    CorrectAnswer: Dwarf planet
+    WrongAnswers:
+    - Asteroid
+    - Comet
+    - Moon
+  - Text: What is the largest volcano in the solar system?
+    CorrectAnswer: Olympus Mons
+    WrongAnswers:
+    - Mauna Loa
+    - Mount Etna
+    - Krakatoa
+  - Text: What mainly causes ocean tides on Earth?
+    CorrectAnswer: The Moon
+    WrongAnswers:
+    - The Sun
+    - Wind
+    - Earth's rotation
+  - Text: What is the speed of sound in air?
+    CorrectAnswer: About 1,200 km/h
+    WrongAnswers:
+    - About 300 km/h
+    - About 5,000 km/h
+    - About 12,000 km/h
+  - Text: How many eyes do most spiders have?
+    CorrectAnswer: 8
+    WrongAnswers:
+    - 2
+    - 4
+    - 6
+  - Text: What is a baby kangaroo called?
+    CorrectAnswer: Joey
+    WrongAnswers:
+    - Kit
+    - Cub
+    - Calf
+  - Text: What is a group of owls called?
+    CorrectAnswer: A parliament
+    WrongAnswers:
+    - A murder
+    - A pod
+    - A colony
+  - Text: Which mammal has the longest pregnancy?
+    CorrectAnswer: Elephant
+    WrongAnswers:
+    - Blue whale
+    - Giraffe
+    - Rhinoceros
+  - Text: Which of these mammals lays eggs?
+    CorrectAnswer: Platypus
+    WrongAnswers:
+    - Otter
+    - Beaver
+    - Opossum
+  - Text: What colour is octopus blood?
+    CorrectAnswer: Blue
+    WrongAnswers:
+    - Red
+    - Green
+    - Clear
+  - Text: What is the heaviest internal organ of the human body?
+    CorrectAnswer: Liver
+    WrongAnswers:
+    - Brain
+    - Heart
+    - Lungs
+  - Text: Who developed the first polio vaccine?
+    CorrectAnswer: Jonas Salk
+    WrongAnswers:
+    - Louis Pasteur
+    - Edward Jenner
+    - Alexander Fleming
+  - Text: What is the SI unit of force?
+    CorrectAnswer: Newton
+    WrongAnswers:
+    - Joule
+    - Pascal
+    - Watt
+  - Text: What does a Geiger counter measure?
+    CorrectAnswer: Radiation
+    WrongAnswers:
+    - Earthquakes
+    - Air pressure
+    - Humidity
+  - Text: In which part of the body is the smallest bone?
+    CorrectAnswer: Ear
+    WrongAnswers:
+    - Toe
+    - Finger
+    - Nose
+  - Text: How much of Earth's surface is covered by water?
+    CorrectAnswer: About 71%
+    WrongAnswers:
+    - About 50%
+    - About 60%
+    - About 85%
+  - Text: How old is the universe?
+    CorrectAnswer: 13.8 billion years
+    WrongAnswers:
+    - 4.5 billion years
+    - 100 billion years
+    - 1 trillion years
+  - Text: Which planet is less dense than water?
+    CorrectAnswer: Saturn
+    WrongAnswers:
+    - Jupiter
+    - Uranus
+    - Neptune
+  - Text: How many people have walked on the Moon?
+    CorrectAnswer: 12
+    WrongAnswers:
+    - 6
+    - 18
+    - 24
+  - Text: "What does the \"c\" stand for in E = mc\xB2?"
+    CorrectAnswer: Speed of light
+    WrongAnswers:
+    - Charge
+    - Constant
+    - Carbon
+  - Text: Which colour of visible light has the longest wavelength?
+    CorrectAnswer: Red
+    WrongAnswers:
+    - Violet
+    - Blue
+    - Green
+  - Text: How many bones are in a shark's skeleton?
+    CorrectAnswer: 0
+    WrongAnswers:
+    - 50
+    - 150
+    - 300
+  - Text: Which blood cells fight infections?
+    CorrectAnswer: White blood cells
+    WrongAnswers:
+    - Red blood cells
+    - Platelets
+    - Stem cells
+  - Text: What shape are the cells of a honeycomb?
+    CorrectAnswer: Hexagon
+    WrongAnswers:
+    - Pentagon
+    - Octagon
+    - Square
+  - Text: How many legs does a lobster have?
+    CorrectAnswer: 10
+    WrongAnswers:
+    - 6
+    - 8
+    - 12
+  - Text: Who wrote "Pride and Prejudice"?
+    CorrectAnswer: Jane Austen
+    WrongAnswers:
+    - "Charlotte Bront\xEB"
+    - "Emily Bront\xEB"
+    - George Eliot
+  - Text: Who wrote "Wuthering Heights"?
+    CorrectAnswer: "Emily Bront\xEB"
+    WrongAnswers:
+    - "Charlotte Bront\xEB"
+    - "Anne Bront\xEB"
+    - Jane Austen
+  - Text: Who wrote "Crime and Punishment"?
+    CorrectAnswer: Fyodor Dostoevsky
+    WrongAnswers:
+    - Leo Tolstoy
+    - Anton Chekhov
+    - Nikolai Gogol
+  - Text: Who wrote "The Old Man and the Sea"?
+    CorrectAnswer: Ernest Hemingway
+    WrongAnswers:
+    - John Steinbeck
+    - William Faulkner
+    - Mark Twain
+  - Text: Who wrote "One Hundred Years of Solitude"?
+    CorrectAnswer: "Garc\xEDa M\xE1rquez"
+    WrongAnswers:
+    - Jorge Luis Borges
+    - Pablo Neruda
+    - Isabel Allende
+  - Text: Who wrote "The Little Prince"?
+    CorrectAnswer: "Saint-Exup\xE9ry"
+    WrongAnswers:
+    - Victor Hugo
+    - Jules Verne
+    - Albert Camus
+  - Text: "Who wrote \"Les Mis\xE9rables\"?"
+    CorrectAnswer: Victor Hugo
+    WrongAnswers:
+    - Alexandre Dumas
+    - "\xC9mile Zola"
+    - Gustave Flaubert
+  - Text: Who wrote "The Divine Comedy"?
+    CorrectAnswer: Dante Alighieri
+    WrongAnswers:
+    - Petrarch
+    - Boccaccio
+    - Virgil
+  - Text: Who wrote "Alice's Adventures in Wonderland"?
+    CorrectAnswer: Lewis Carroll
+    WrongAnswers:
+    - Roald Dahl
+    - C.S. Lewis
+    - Beatrix Potter
+  - Text: Who wrote "Brave New World"?
+    CorrectAnswer: Aldous Huxley
+    WrongAnswers:
+    - George Orwell
+    - Ray Bradbury
+    - H.G. Wells
+  - Text: Who wrote the story where Gregor Samsa turns into an insect?
+    CorrectAnswer: Franz Kafka
+    WrongAnswers:
+    - Albert Camus
+    - Hermann Hesse
+    - Thomas Mann
+  - Text: In which city is "Romeo and Juliet" set?
+    CorrectAnswer: Verona
+    WrongAnswers:
+    - Venice
+    - Florence
+    - Padua
+  - Text: Which painter cut off part of his own ear?
+    CorrectAnswer: Vincent van Gogh
+    WrongAnswers:
+    - Paul Gauguin
+    - Edvard Munch
+    - Claude Monet
+  - Text: Who painted "The Birth of Venus"?
+    CorrectAnswer: Sandro Botticelli
+    WrongAnswers:
+    - Raphael
+    - Titian
+    - Caravaggio
+  - Text: Who painted "The Night Watch"?
+    CorrectAnswer: Rembrandt
+    WrongAnswers:
+    - Johannes Vermeer
+    - Peter Paul Rubens
+    - Frans Hals
+  - Text: Who painted the "Water Lilies" series?
+    CorrectAnswer: Claude Monet
+    WrongAnswers:
+    - "\xC9douard Manet"
+    - Auguste Renoir
+    - Edgar Degas
+  - Text: Which artist is famous for paintings of Campbell's soup cans?
+    CorrectAnswer: Andy Warhol
+    WrongAnswers:
+    - Roy Lichtenstein
+    - Keith Haring
+    - Jackson Pollock
+  - Text: Who painted "The Kiss", covered in gold leaf?
+    CorrectAnswer: Gustav Klimt
+    WrongAnswers:
+    - Egon Schiele
+    - Edvard Munch
+    - Henri Matisse
+  - Text: In which city is Michelangelo's "David"?
+    CorrectAnswer: Florence
+    WrongAnswers:
+    - Rome
+    - Venice
+    - Milan
+  - Text: "In which city is the Sagrada Fam\xEDlia?"
+    CorrectAnswer: Barcelona
+    WrongAnswers:
+    - Madrid
+    - Seville
+    - Valencia
+  - Text: What nationality was Frida Kahlo?
+    CorrectAnswer: Mexican
+    WrongAnswers:
+    - Spanish
+    - Argentinian
+    - Cuban
+  - Text: What nationality was Hans Christian Andersen?
+    CorrectAnswer: Danish
+    WrongAnswers:
+    - Swedish
+    - Norwegian
+    - German
+  - Text: How many symphonies did Beethoven complete?
+    CorrectAnswer: 9
+    WrongAnswers:
+    - 5
+    - 7
+    - 12
+  - Text: Who composed "The Magic Flute"?
+    CorrectAnswer: Mozart
+    WrongAnswers:
+    - Beethoven
+    - Wagner
+    - Verdi
+  - Text: Who composed "Swan Lake"?
+    CorrectAnswer: Tchaikovsky
+    WrongAnswers:
+    - Rachmaninoff
+    - Stravinsky
+    - Prokofiev
+  - Text: "In which country was Fr\xE9d\xE9ric Chopin born?"
+    CorrectAnswer: Poland
+    WrongAnswers:
+    - France
+    - Austria
+    - Hungary
+  - Text: What nationality is the band ABBA?
+    CorrectAnswer: Swedish
+    WrongAnswers:
+    - Norwegian
+    - Danish
+    - Dutch
+  - Text: What was the name of Elvis Presley's home?
+    CorrectAnswer: Graceland
+    WrongAnswers:
+    - Neverland
+    - Paisley Park
+    - Memphis Manor
+  - Text: Who was the drummer of The Beatles?
+    CorrectAnswer: Ringo Starr
+    WrongAnswers:
+    - George Harrison
+    - Paul McCartney
+    - John Lennon
+  - Text: Which orchestral instrument has 47 strings?
+    CorrectAnswer: Harp
+    WrongAnswers:
+    - Cello
+    - Double bass
+    - Lute
+  - Text: How many lines does a musical staff have?
+    CorrectAnswer: 5
+    WrongAnswers:
+    - 4
+    - 6
+    - 7
+  - Text: What does "forte" mean in music?
+    CorrectAnswer: Loud
+    WrongAnswers:
+    - Soft
+    - Fast
+    - Slow
+  - Text: Who was known as the "Queen of Soul"?
+    CorrectAnswer: Aretha Franklin
+    WrongAnswers:
+    - Whitney Houston
+    - Tina Turner
+    - Diana Ross
+  - Text: Which rapper's real name is Marshall Mathers?
+    CorrectAnswer: Eminem
+    WrongAnswers:
+    - Jay-Z
+    - 50 Cent
+    - Snoop Dogg
+  - Text: How many Oscars did "Titanic" win?
+    CorrectAnswer: 11
+    WrongAnswers:
+    - 7
+    - 9
+    - 14
+  - Text: What is Han Solo's ship called in "Star Wars"?
+    CorrectAnswer: Millennium Falcon
+    WrongAnswers:
+    - X-Wing
+    - Death Star
+    - Executor
+  - Text: Which film features the line "I'll be back"?
+    CorrectAnswer: The Terminator
+    WrongAnswers:
+    - Die Hard
+    - Predator
+    - RoboCop
+  - Text: What is the fictional country in "Black Panther"?
+    CorrectAnswer: Wakanda
+    WrongAnswers:
+    - Zamunda
+    - Genovia
+    - Latveria
+  - Text: Which film is about a clownfish searching for his son?
+    CorrectAnswer: Finding Nemo
+    WrongAnswers:
+    - Shark Tale
+    - The Little Mermaid
+    - Moana
+  - Text: What is the chemistry teacher's name in "Breaking Bad"?
+    CorrectAnswer: Walter White
+    WrongAnswers:
+    - Jesse Pinkman
+    - Saul Goodman
+    - Hank Schrader
+  - Text: Which TV series has a parallel world called the Upside Down?
+    CorrectAnswer: Stranger Things
+    WrongAnswers:
+    - Dark
+    - Twin Peaks
+    - The OA
+  - Text: What is the name of Batman's butler?
+    CorrectAnswer: Alfred
+    WrongAnswers:
+    - Jarvis
+    - Lucius
+    - Jeeves
+  - Text: What is the code name of James Bond's boss?
+    CorrectAnswer: M
+    WrongAnswers:
+    - Q
+    - C
+    - X
+  - Text: Who directed "Psycho" (1960)?
+    CorrectAnswer: Alfred Hitchcock
+    WrongAnswers:
+    - Stanley Kubrick
+    - Orson Welles
+    - Billy Wilder
+  - Text: What is the name of the hotel in "The Shining"?
+    CorrectAnswer: Overlook Hotel
+    WrongAnswers:
+    - Bates Motel
+    - Grand Budapest
+    - Hotel California
+  - Text: Who is the Roman god of war?
+    CorrectAnswer: Mars
+    WrongAnswers:
+    - Jupiter
+    - Neptune
+    - Mercury
+  - Text: Who is the king of the Norse gods?
+    CorrectAnswer: Odin
+    WrongAnswers:
+    - Thor
+    - Loki
+    - Freyr
+  - Text: In Greek mythology, what was Medusa's hair made of?
+    CorrectAnswer: Snakes
+    WrongAnswers:
+    - Fire
+    - Gold
+    - Seaweed
+  - Text: Who is the messenger of the Greek gods?
+    CorrectAnswer: Hermes
+    WrongAnswers:
+    - Apollo
+    - Ares
+    - Hephaestus
+  - Text: In Greek mythology, who opened a jar that released all evils?
+    CorrectAnswer: Pandora
+    WrongAnswers:
+    - Persephone
+    - Helen
+    - Medea
+  - Text: Which Greek hero's only weak spot was his heel?
+    CorrectAnswer: Achilles
+    WrongAnswers:
+    - Hercules
+    - Odysseus
+    - Perseus
+  - Text: How many labours did Hercules perform?
+    CorrectAnswer: 12
+    WrongAnswers:
+    - 7
+    - 9
+    - 10
+  - Text: What did Nintendo originally make?
+    CorrectAnswer: Playing cards
+    WrongAnswers:
+    - Toys
+    - Televisions
+    - Arcade machines
+  - Text: How many blocks make up each Tetris piece?
+    CorrectAnswer: 4
+    WrongAnswers:
+    - 3
+    - 5
+    - 6
+  - Text: What is the hero's name in "The Legend of Zelda"?
+    CorrectAnswer: Link
+    WrongAnswers:
+    - Zelda
+    - Ganon
+    - Navi
+  - Text: What does "NPC" stand for in games?
+    CorrectAnswer: Non-player character
+    WrongAnswers:
+    - New player class
+    - Network player client
+    - Non-physical clone
+  - Text: In which year was Google founded?
+    CorrectAnswer: 1998
+    WrongAnswers:
+    - 1995
+    - 2001
+    - 2004
+  - Text: What does "Wi-Fi" stand for?
+    CorrectAnswer: Nothing
+    WrongAnswers:
+    - Wireless Fidelity
+    - Wireless Finder
+    - Wide Field
+  - Text: Which company created the Java programming language?
+    CorrectAnswer: Sun Microsystems
+    WrongAnswers:
+    - Microsoft
+    - IBM
+    - Apple
+  - Text: Who is considered the first computer programmer?
+    CorrectAnswer: Ada Lovelace
+    WrongAnswers:
+    - Alan Turing
+    - Grace Hopper
+    - Charles Babbage
+  - Text: Which company was originally called "Blue Ribbon Sports"?
+    CorrectAnswer: Nike
+    WrongAnswers:
+    - Adidas
+    - Puma
+    - Reebok
+  - Text: Which car brand's logo has four rings?
+    CorrectAnswer: Audi
+    WrongAnswers:
+    - BMW
+    - Volkswagen
+    - Toyota
+  - Text: Which country is the car maker Skoda from?
+    CorrectAnswer: Czech Republic
+    WrongAnswers:
+    - Slovakia
+    - Poland
+    - Hungary
+  - Text: How many players are in a rugby union team?
+    CorrectAnswer: 15
+    WrongAnswers:
+    - 11
+    - 12
+    - 13
+  - Text: Which country won the 2010 FIFA World Cup?
+    CorrectAnswer: Spain
+    WrongAnswers:
+    - Netherlands
+    - Germany
+    - Brazil
+  - Text: Which man has won the most Grand Slam tennis titles?
+    CorrectAnswer: Novak Djokovic
+    WrongAnswers:
+    - Rafael Nadal
+    - Roger Federer
+    - Pete Sampras
+  - Text: In which sport is the Stanley Cup awarded?
+    CorrectAnswer: Ice hockey
+    WrongAnswers:
+    - Baseball
+    - Basketball
+    - American football
+  - Text: In bowling, what are three strikes in a row called?
+    CorrectAnswer: A turkey
+    WrongAnswers:
+    - A hat trick
+    - An eagle
+    - A triple
+  - Text: How long is an Olympic swimming pool?
+    CorrectAnswer: 50 m
+    WrongAnswers:
+    - 25 m
+    - 75 m
+    - 100 m
+  - Text: What is the maximum break in snooker?
+    CorrectAnswer: 147
+    WrongAnswers:
+    - 100
+    - 160
+    - 180
+  - Text: In which sport is the Ryder Cup played?
+    CorrectAnswer: Golf
+    WrongAnswers:
+    - Tennis
+    - Cricket
+    - Sailing
+  - Text: In which country was table tennis invented?
+    CorrectAnswer: England
+    WrongAnswers:
+    - China
+    - Japan
+    - Sweden
+  - Text: Which other sport did Michael Jordan play professionally?
+    CorrectAnswer: Baseball
+    WrongAnswers:
+    - Golf
+    - American football
+    - Ice hockey
+  - Text: Which boxer called himself "The Greatest"?
+    CorrectAnswer: Muhammad Ali
+    WrongAnswers:
+    - Mike Tyson
+    - Joe Frazier
+    - George Foreman
+  - Text: Which country has won the most Olympic gold medals?
+    CorrectAnswer: United States
+    WrongAnswers:
+    - Soviet Union
+    - China
+    - Germany
+  - Text: How many players does an ice hockey team have on the ice?
+    CorrectAnswer: 6
+    WrongAnswers:
+    - 5
+    - 7
+    - 11
+  - Text: Which nut is used to make marzipan?
+    CorrectAnswer: Almond
+    WrongAnswers:
+    - Hazelnut
+    - Walnut
+    - Cashew
+  - Text: Which fruit is Calvados made from?
+    CorrectAnswer: Apple
+    WrongAnswers:
+    - Pear
+    - Grape
+    - Plum
+  - Text: Which grain is used to make sake?
+    CorrectAnswer: Rice
+    WrongAnswers:
+    - Barley
+    - Wheat
+    - Millet
+  - Text: Which berry gives gin its main flavour?
+    CorrectAnswer: Juniper
+    WrongAnswers:
+    - Elderberry
+    - Blackcurrant
+    - Cranberry
+  - Text: Which pasta's name means "little tongues"?
+    CorrectAnswer: Linguine
+    WrongAnswers:
+    - Penne
+    - Fusilli
+    - Farfalle
+  - Text: Which country does Gouda cheese come from?
+    CorrectAnswer: Netherlands
+    WrongAnswers:
+    - Belgium
+    - Switzerland
+    - Denmark
+  - Text: What is the main ingredient of traditional pesto?
+    CorrectAnswer: Basil
+    WrongAnswers:
+    - Spinach
+    - Parsley
+    - Rocket
+  - Text: Which fruit has its seeds on the outside?
+    CorrectAnswer: Strawberry
+    WrongAnswers:
+    - Raspberry
+    - Kiwi
+    - Fig
+  - Text: Which beer style is named after a Czech city?
+    CorrectAnswer: Pilsner
+    WrongAnswers:
+    - Stout
+    - IPA
+    - Porter
+  - Text: How many sides does a dodecagon have?
+    CorrectAnswer: 12
+    WrongAnswers:
+    - 10
+    - 14
+    - 20
+  - Text: Which year is MCMLXXXIV?
+    CorrectAnswer: 1984
+    WrongAnswers:
+    - 1964
+    - 1974
+    - 1986
+  - Text: How many pieces does each player start with in chess?
+    CorrectAnswer: 16
+    WrongAnswers:
+    - 12
+    - 18
+    - 20
+  - Text: How many black keys does a standard piano have?
+    CorrectAnswer: 36
+    WrongAnswers:
+    - 32
+    - 40
+    - 44
+  - Text: How many is a baker's dozen?
+    CorrectAnswer: 13
+    WrongAnswers:
+    - 12
+    - 14
+    - 24
+  - Text: What is the currency of Switzerland?
+    CorrectAnswer: Swiss franc
+    WrongAnswers:
+    - Euro
+    - Swiss mark
+    - Krone
+  - Text: What is the currency of South Korea?
+    CorrectAnswer: Won
+    WrongAnswers:
+    - Yen
+    - Yuan
+    - Ringgit
+  - Text: What is the currency of Poland?
+    CorrectAnswer: Zloty
+    WrongAnswers:
+    - Koruna
+    - Forint
+    - Euro
+  - Text: How do you say "thank you" in Japanese?
+    CorrectAnswer: Arigato
+    WrongAnswers:
+    - Konnichiwa
+    - Sayonara
+    - Kanpai
+  - Text: Which alphabet is used to write Russian?
+    CorrectAnswer: Cyrillic
+    WrongAnswers:
+    - Latin
+    - Greek
+    - Glagolitic
+  - Text: What is the name of the Korean alphabet?
+    CorrectAnswer: Hangul
+    WrongAnswers:
+    - Kanji
+    - Hiragana
+    - Devanagari
+  - Text: Which word stands for Z in the NATO phonetic alphabet?
+    CorrectAnswer: Zulu
+    WrongAnswers:
+    - Zebra
+    - Zero
+    - Zeta
+  - Text: What colour is an aircraft's black box?
+    CorrectAnswer: Orange
+    WrongAnswers:
+    - Black
+    - Red
+    - Yellow
